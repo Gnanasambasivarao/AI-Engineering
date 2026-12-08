@@ -1,5 +1,6 @@
 # AI-Engineering
 A personal AI learning journal documenting day-to-day concepts, queries, and techniques.
+
 👉👉Day-1:
 Today i started with basic core foundation of my learning journey. 
 I choose python as my programming language so i started learning basic concept like      varaible and data types, userinput, type converstion and opertors in python.
